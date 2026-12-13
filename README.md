@@ -107,5 +107,5 @@
 
 <div align="center">
   <img src="./Sondos-Mohamed CV.jpg" width="800" alt="Sondos Mohamed Resume">
-</div>
+</div
 ---
